@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PillNear</title>
+  <style>
+    :root {
+      --paper: #FBF8F3;
+      --white: #FFFFFF;
+      --ink: #1C2B27;
+      --muted: #5B6A64;
+      --teal: #0E6B5C;
+      --teal-light: #E8F3F0;
+      --mist: #E4EFEC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      padding: 32px 18px 64px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--mist);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--teal-light);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .meta {
+      margin: 0 0 24px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 18px;
+      color: var(--teal);
+    }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    p { margin: 0 0 14px; }
+    a { color: var(--teal); font-weight: 600; }
+    .note {
+      margin-top: 24px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--teal-light);
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">PillNear · Android &amp; Web</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      Last updated: 23 December 2026 · App Package: <code>com.pillnear.app</code> · Contact:
+      <a href="mailto:support@pillnear.com">support@pillnear.com</a>
+    </p>
+
+    <p>
+      PillNear helps patients check which nearby verified independent pharmacy lists a medicine
+      in stock and at what price. You can search without creating an account. This policy explains
+      what data PillNear collects, uses, stores, and shares across the Android app and website.
+    </p>
+
+    <h2>1. Information used without an account</h2>
+    <ul>
+      <li>
+        <strong>Searches:</strong> We record aggregated medicine search counts and whether local
+        matches were found so pharmacies know what stock patients look for. These counts do not
+        contain your name, mobile number, or precise GPS coordinates.
+      </li>
+      <li>
+        <strong>Location (Optional GPS / Area):</strong> With your permission
+        (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>), your location is
+        rounded and used only to sort nearby pharmacies by distance. Your chosen area is saved
+        locally on your device; PillNear does not track or store your location history.
+      </li>
+      <li>
+        <strong>Camera &amp; Prescription Photos:</strong> When you take or pick a prescription photo
+        (<code>CAMERA</code> / photo picker), the image is sent over HTTPS only to read suggested
+        medicine names and is immediately discarded. PillNear does not store your prescription photo
+        or extracted text on our servers.
+      </li>
+      <li>
+        <strong>Microphone &amp; Voice Input:</strong> With your permission
+        (<code>RECORD_AUDIO</code>), spoken searches or medicine names are converted via your
+        device speech recognizer solely to pre-fill search or list items. Raw audio is never stored
+        by PillNear.
+      </li>
+      <li>
+        <strong>Issue Reports:</strong> If you submit an inaccurate price or stock report, the
+        report details are stored and shared with the relevant pharmacy and PillNear reviewers
+        without exposing your identity publicly.
+      </li>
+    </ul>
+
+    <h2>2. Information stored when you create an account</h2>
+    <ul>
+      <li>
+        <strong>Account Profile:</strong> Your name, 10-digit mobile number, optional email address,
+        and password (stored exclusively as a one-way cryptographic hash).
+      </li>
+      <li>
+        <strong>Saved Medicines, Alerts &amp; Refill Tracker:</strong> Medicines you save, restock
+        alerts, family refill tracker groups, and optional shared care-list codes you choose to
+        create.
+      </li>
+      <li>
+        <strong>Optional Personal Gemini API Key:</strong> If you optionally supply your own Google
+        Gemini API key for handwritten prescription scanning, it is stored encrypted in your
+        account and used only for your own OCR requests.
+      </li>
+      <li>
+        <strong>Pharmacy Owners:</strong> If you register as a pharmacy owner, your pharmacy's
+        public name, address, phone number, opening hours, coordinates, stock, and prices are
+        shown to patients. Drug licence numbers and owner account details are visible only to you
+        and PillNear verification administrators.
+      </li>
+    </ul>
+
+    <h2>3. Third-party services</h2>
+    <ul>
+      <li>
+        <strong>Prescription Reading (OCR):</strong> When you scan a prescription photo, the image
+        may be processed by an OCR / vision model provider (your own Google Gemini key if added, or
+        PillNear's default configured OCR service) strictly to extract candidate medicine names.
+      </li>
+      <li>
+        <strong>On-Device Translation:</strong> If you download an optional ~30 MB Gujarati or
+        Hindi offline language pack, Google ML Kit downloads that language model directly to your
+        device and translates medicine descriptions locally without sending text back out.
+      </li>
+      <li>
+        <strong>External Actions You Initiate:</strong> Tapping Call, Directions, or WhatsApp opens
+        your phone dialer, Google Maps, or WhatsApp directly; those external apps operate under
+        their own privacy policies.
+      </li>
+    </ul>
+
+    <h2>4. Data sharing, ads, and security</h2>
+    <p>
+      We do <strong>not</strong> sell your personal information, show third-party advertisements, or
+      embed third-party ad-tracking SDKs. Authentication tokens and locally saved keys are kept in
+      encrypted device storage (Android Keystore / EncryptedSharedPreferences), and network traffic
+      to production servers uses HTTPS encryption in transit.
+    </p>
+
+    <h2>5. Account and data deletion</h2>
+    <p>
+      You can remove saved medicines, refill tracker entries, or stored Gemini API keys directly
+      from the app at any time. To request permanent deletion of your account and associated
+      personal data, email <a href="mailto:support@pillnear.com">support@pillnear.com</a> from your
+      email or include your registered mobile number.
+    </p>
+
+    <div class="note">
+      <strong>Medical Disclaimer:</strong> PillNear provides pharmacy-reported stock and pricing
+      information only. It does not sell medicines, issue prescriptions, or offer medical diagnosis.
+      Always confirm availability by phone and consult a licensed doctor or pharmacist before
+      switching medicines.
+    </div>
+  </main>
+</body>
+</html>
